@@ -1,0 +1,6 @@
+discord.py[voice]
+asyncio
+yt-dlp
+bgutil-ytdlp-pot-provider
+PyNaCl
+python-dotenv
